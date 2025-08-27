@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Detail - Rudraksha</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+   
+    .scrollbar-hide::-webkit-scrollbar { display: none; }
+    .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-white">
+
+  <div class="max-w-7xl mx-auto px-6 py-3 text-sm text-gray-600">
+   <button class="font-semibold hover:text-yellow-600"> Home > </button> 
+   <button class="font-semibold hover:text-yellow-600"> Store > </button>
+   <button class="font-semibold hover:text-yellow-600">Rudraksha ></button> 
+   <span class="text-red-600 font-bold">1 Mukhi Rudraksha</span>
+  </div>
+
+  <section class="max-w-7xl mx-auto p-6 grid md:grid-cols-2 gap-8">
+
+
+    <div>
+      <img id="mainImage" src="uFEhRhc8kfiRP8uWnoHJ7lkeaWKNddqQ6mY177gL.png" alt="Product Image" class="rounded-lg shadow-md mb-4 w-full">
+      <div class="flex space-x-3">
+        <img src="2cm8PMQwyFKXK8wlsvVqYxzIVGplaEBGa5o7Ub0T.png" onclick="changeImage(this)" class="w-20 h-20 rounded cursor-pointer border hover:border-2 border-yellow-700">
+        <img src="I2s1U2FJYB0nJWXNhiPZ1O8jwYingJbLYspzLzhL.png" onclick="changeImage(this)" class="w-20 h-20 rounded cursor-pointer border hover:border-2 border-yellow-700">
+        <img src="qxf2qnvyjNOIfBn070gvy0W9GKjfBcQUxOoqymHt.png" onclick="changeImage(this)" class="w-20 h-20 rounded cursor-pointer border hover:border-2 border-yellow-700">
+        <img src="u4aHIAB6n2lrrgXSDz0S4aF5OfrCcshcIlUHo0ns.png" onclick="changeImage(this)" class="w-20 h-20 rounded cursor-pointer border hover:border-2 border-yellow-700">
+        <img src="uFEhRhc8kfiRP8uWnoHJ7lkeaWKNddqQ6mY177gL.png" onclick="changeImage(this)" class="w-20 h-20 rounded cursor-pointer border hover:border-2 border-yellow-700">
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="flex items-start justify-between">
+        <div>
+          <h2 class="text-gray-500">Rudraksha</h2>
+          <h1 class="text-3xl font-bold text-gray-800">1 Mukhi Rudraksha</h1>
+          <p class="text-red-600 text-xl font-semibold mt-2">₹2871.00</p>
+          <p class="text-xl font-bold text-gray-500">100% Authentic Rudraksha</p>
+        </div>
+
+    
+        <div class="flex space-x-3">
+    
+          <button id="favBtn" class="w-10 h-10 border rounded-full flex items-center justify-center hover:bg-red-100 hover:text-red-500">
+            ❤️
+          </button>
+    
+          <button id="shareBtn" class="w-10 h-10 border rounded-full flex items-center justify-center hover:bg-yellow-100 hover:text-yellow-600">
+            <img src="share.jpeg" alt="share button">
+          </button>
+        </div>
+      </div>
+
+      <label class="block mt-4 font-semibold">Pooja/Energization</label>
+      <select class="border rounded-lg w-full p-2 mt-1">
+        <option>--choose--</option>
+        <option>with Energization</option>
+        <option>Without Energization</option>
+      </select>
+
+      <div class="flex space-x-3 mt-4" id="size-group">
+        <button class="group-btn px-4 py-2 border rounded-lg transition duration-300 transform hover:scale-110 hover:shadow-md">M</button>
+        <button class="group-btn px-4 py-2 border rounded-lg transition duration-300 transform hover:scale-110 hover:shadow-md">L</button>
+      </div>
+
+      <div class="flex space-x-3 mt-4" id="certificate-group">
+        <button class="group-btn px-4 py-2 border rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-md">With Certificate</button>
+        <button class="group-btn px-4 py-2 border rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-md">Without Certificate</button>
+      </div>
+
+      <div class="flex items-center space-x-3 mt-4">
+        <button id="decQty" class="px-3 py-1 border rounded-lg hover:bg-yellow-300">-</button>
+        <span id="qty" class="px-4">1</span>
+        <button id="incQty" class="px-3 py-1 border rounded-lg hover:bg-yellow-300">+</button>
+        <button class="bg-yellow-500 px-5 py-2 rounded-lg text-white transition duration-300 transform hover:scale-105 hover:shadow-md hover:bg-yellow-700  font-medium">Add to Cart</button>
+      </div>
+
+      <button class="bg-yellow-600 px-6 py-3 rounded-lg text-white transition duration-300 transform hover:scale-105 hover:shadow-md hover:bg-yellow-700 font-semibold mt-4 w-full">Buy Now</button>
+
+      <ul class="mt-6 space-y-2 font-semibold text-gray-700">
+        <li>⬤ Deepens Meditation and Spiritual Connection</li>
+        <li>⬤ Brings Clarity and Removes Obstacles</li>
+        <li>⬤ Awakens Spiritual Consciousness</li>
+        <li>⬤ Enhances Leadership Qualities</li>
+        <li>⬤ Find Inner Balance</li>
+      </ul>
+    </div>
+  </section>
+
+  
+  <div id="sharePopup" class="hidden fixed inset-0 bg-black bg-opacity-40 flex items-center justify-center z-50">
+    <div class="bg-white rounded-xl shadow-lg p-6 w-80 border-2 border-yellow-500 animate-fadeIn">
+      <h2 class="text-lg font-bold text-yellow-600 mb-3">Share this Rudraksha</h2>
+
+  
+      <div class="flex items-center mb-4">
+        <input id="pageLink" type="text" value="http://127.0.0.1:5500/index.html" readonly class="flex-1 border rounded-l-lg px-2 py-1 text-sm">
+        <button onclick="copyLink()" class="bg-yellow-500 text-white px-3 py-1 rounded-r-lg">Copy</button>
+      </div>
+
+  
+      <div class="grid grid-cols-3 gap-3 text-center">
+        <a href="https://api.whatsapp.com/send?text=https://yourwebsite.com/product/red-jasper" target="_blank" class="bg-green-500 text-white py-2 rounded-lg hover:opacity-90">WhatsApp</a>
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https://yourwebsite.com/product/red-jasper" target="_blank" class="bg-blue-600 text-white py-2 rounded-lg hover:opacity-90">Facebook</a>
+        <a href="https://www.instagram.com/" target="_blank" class="bg-pink-500 text-white py-2 rounded-lg hover:opacity-90">Instagram</a>
+      </div>
+
+  
+      <button id="closePopup" class="mt-5 w-full bg-yellow-600 text-white py-2 rounded-lg font-semibold">Close</button>
+    </div>
+  </div>
+
+  
+  <div class="max-w-7xl mx-auto px-6 mt-10">
+    
+    <div class="flex space-x-6 border-b pb-2 font-semibold text-gray-600">
+      <button class="tab-btn text-yellow-600 border-b-2 border-yellow-600" data-tab="about">About Product</button>
+      <button class="tab-btn" data-tab="benefits">Benefits</button>
+      <button class="tab-btn" data-tab="faq">FAQ's</button>
+      <button class="tab-btn" data-tab="shipping">Shipping & Return</button>
+      <button class="tab-btn" data-tab="reviews">Product reviews</button>
+    </div>
+  
+    
+    <div class="mt-6 text-gray-700 leading-relaxed">
+      
+      <div class="tab-content" id="about">
+        <h2 class="text-lg font-bold">1 Mukhi Rudraksha </h2>
+        <p class="mt-2">The 1 Mukhi Rudraksha is a rare and powerful talisman revered in Hinduism. Considered the “king” of all Rudrakshas, ​​the 1 Mukhi contains the ultimate essence of Lord Shiva, the transformator and destroyer. This guide delves deep into the world of the 1 Mukhi Rudraksha, exploring its history, symbolism, and the profound impact it can have on your spiritual journey.</p>
+        <h4 class="text-lg font-bold">Ekavaktra: Shiva: Sakshat Brahmahatya Vyapohati. </h4>
+        <p class="mt-3 text-red-500 font-bold"> एकवक्त्रः शिवः साक्षाद् ब्रह्महत्या व्यपोहति। <br>
+
+            The 1 Mukhi Rudraksha is the manifestation of Shiva, it destroys Brahmahatya. The 1 Mukhi Rudraksha should be worn by all those who wish to atone for their sins, whether small or big.</p>
+        <h2 class="text-lg font-bold mt-4">History and Significance of 1 Mukhi Rudraksha.</h2>
+        <p class="mt-2">Legends describe the origin of Rudrakshas from the tears of Lord Shiva. Specifically, the 1 Mukhi Rudraksha is derived from his one, divine tear. This singular crack (mukhi) symbolizes the inseparable unity of existence, the unity of the soul (Atman) with the universal consciousness (Brahman). Throughout history, the 1 Mukhi Rudraksha has been a revered spiritual tool by yogis, monks and devotees to create a deeper connection with the divine.</p>
+        <h2 class="text-lg font-bold mt-4">Who should wear 1 Mukhi Rudraksha according to astrology</h2>
+        <p class="mt-2">Ek Mukhi Rudraksha is related to the Sun and Sun is the first planet among the 9 planets and is also considered the king. If the Sun is inauspicious in the horoscope, then the native suffers from eye diseases, headache, bone weakness, physical diseases, and also feels lack of good fortune and self-confidence at the spiritual level. Wearing this Ek Mukhi Rudraksha resolves the inauspicious condition of the Sun and the Sun God is pleased with the wearer. The native achieves all kinds of success in life.</p>
+        <h2 class="text-lg font-bold mt-4">How to wear 1 Mukhi Rudraksha</h2>
+        <p class="mt-2">Due to its immense power, it is advisable to perform proper rituals before wearing the 1 Mukhi Rudraksha. Here is a suggested method: <br>
+
+            Purification: Purify the Rudraksha with Gangajal (holy water from the Ganges River) or holy mantra chanting (such as “Om Namah Shivaya”). <br>
+            Energising: Perform a puja (prayer ceremony) dedicated to Lord Shiva, seeking his blessings to wear this powerful Rudraksha. <br>
+            Wearing: Ideally, wear the Rudraksha on your right hand or dominant hand. It can also be worn around the neck with respect.</p>
+        <h2 class="text-lg font-bold mt-4">Do:</h2>
+        <ul class="list-disc list-inside mt-2 space-y-2"></ul>
+        <li>Maintain physical and mental purity while wearing the Rudraksha.</li>
+        <li> Wear the Rudraksha with utmost respect, devotion, and faith.</li>
+        
+        <h2 class="text-lg font-bold mt-4">Don't:</h2>
+        <ul class="list-disc list-inside mt-2 space-y-2"></ul>
+        <li> Wear the Rudraksha while consuming meat or alcohol.</li>
+        <li>Do not expose the Rudraksha to harsh chemicals or pollutants.</li>
+        
+      </div>
+  
+      
+      <div class="tab-content hidden" id="benefits">
+        <h2 class="text-lg font-bold"> Benefits of 1 Mukhi Rudraksha</h2>
+        <p class="mt-2">The 1 Mukhi Rudraksha is widely revered for its potent spiritual properties and astrological associations with the Sun, the giver of life and vitality. Here's a glimpse into the believed benefits of wearing a 1 Mukhi Rudraksha:</p>
+        <ul class="list-disc list-inside mt-2 space-y-2">
+          <li>Deepens Meditation and Spiritual Connection: The Rudraksha is said to enhance focus during meditation, leading to a deeper connection with the divine and inner peace.
+        </li>
+          <li>Awakens Spiritual Consciousness: It is believed to awaken the wearer's kundalini energy and guide them on their spiritual path towards self-realization. </li>
+          <li>Brings Clarity and Removes Obstacles: The influence of the Sun is said to promote mental clarity, remove negativity, and pave the way for spiritual progress.</li>
+          <li>Connect with the Earth: Red Jasper is a grounding stone, fostering a deep connection to the Earth's nurturing energy. Experience a sense of security and stability as you reconnect with your roots. </li>
+          <li>Enhances Leadership Qualities: The Rudraksha is believed to instill leadership qualities, confidence, and a sense of purpose. </li>
+        </ul>
+      </div>
+  
+     
+      <div class="tab-content hidden" id="faq">
+        <h2 class="text-lg font-bold">Frequently Asked Questions</h2>
+        <p class="mt-2"><strong>Q1:Who can wear 1 Mukhi Rudraksha?</strong><br>Due to its potent energy, it is recommended for sincere spiritual seekers and those ready for a deeper connection with the divine. Consultation with a pandit is advised. </p>
+        <p class="mt-3"><strong>Q2: What is the ideal day to wear 1 Mukhi Rudraksha?</strong><br>Mondays or Sundays are considered auspicious for wearing the Rudraksha, subject to a pandit's guidance.</p>
+        <p class="mt-4"><strong>Q3:  Can I wear multiple Rudraksha beads together? </strong><br>Yes, you can combine the 1 Mukhi Rudraksha with compatible Rudraksha beads to amplify specific benefits, but consult a pandit for recommendations.</p>
+        <p class="mt-5"><strong>Q4: How long does it take to see results from wearing 1 Mukhi Rudraksha? </strong><br>The effects can be subtle and gradual, depending on your spiritual practice and faith.</p>
+       
+      </div>
+  
+      
+      <div class="tab-content hidden" id="shipping">
+        <h2 class="text-lg font-bold">Shipping & Return Policy</h2>
+        <ul class="list-disc list-inside mt-2 space-y-2">
+          <li>Order Processing Time: 1–2 business days
+          </li>
+          <li>Energization Time: Additional 1–2 days (performed as per Vedic rituals by our certified priests)
+
+          </li>
+          <li>Estimated Delivery Time (India): 4–7 business days</li>
+          <li>International Delivery Time: 10–15 business days depending on the location</li>
+        </ul>
+        <h2 class="text-lg font-bold mt-4">Shipping & Return Policy</h2>
+        <p>We currently ship across India and select international countries including the USA, UK, Canada, Australia, UAE, Singapore, and more.
+            For other international requests, please contact our team at 📩 support@vedastructure.in</p>
+
+            <h2 class="text-lg font-bold mt-4">💰 Shipping Charges</h2>
+            <ul class="list-disc list-inside mt-2 space-y-2">
+              <li>India: FREE shipping on all prepaid orders
+              </li>
+              <li>Cash on Delivery (COD): ₹50 additional COD fee
+    
+              </li>
+              <li>International Shipping: Charges vary based on location and weight. Calculated at checkout.</li>
+              
+            </ul>
+
+            <h2 class="text-lg font-bold mt-4">💰 Refund Policy</h2>
+            <p>Refunds are issued only under the following conditions:
+
+            </p>
+            <ul class="list-disc list-inside mt-2 space-y-2">
+              <li>Product damaged or broken during shipping (with video proof of unboxing)
+              </li>
+              <li>Wrong product delivered (e.g., different Mukhi or item)
+    
+              </li>
+              <li>Lost in transit, and courier has officially marked it undelivered or lost</li>
+            </ul>
+            <p>✅ If eligible, refund will be processed within 5–7 working days to your original payment method.
+
+            </p>
+      </div>
+  
+      
+      <div class="tab-content hidden" id="reviews">
+        <h2 class="text-lg font-bold">Customer Reviews</h2>
+        <div class="mt-2 border-b pb-2">
+          <p class="font-semibold"> Arpit Pandey - ⭐ ⭐ ⭐ ⭐ ⭐ </p>
+          <p>Very beautiful and powerful bracelet. Helped me feel more energetic!</p>
+        </div>
+        <div class="mt-2">
+          <p class="font-semibold">Harsh singh  - ⭐ ⭐ ⭐ ⭐ ⭐</p>
+          <p>Good quality stone and fast delivery. Highly recommended.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  
+  
+  <section class="max-w-7xl mx-auto px-6 mt-12 relative">
+    <h2 class="text-xl font-bold mb-4">You May Also Like</h2>
+    
+   
+    <button id="prevBtn" class="absolute left-0 top-1/2 -translate-y-1/2 bg-yellow-500 text-white px-3 py-2 rounded-full shadow hover:bg-yellow-600 z-10">
+      ◀
+    </button>
+    
+    
+    <div id="carousel" class="flex overflow-x-auto space-x-6 scrollbar-hide scroll-smooth">
+      
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y1.png" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">1 Mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹3190</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y2.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">2 Mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹1151</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="3 mukhi.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">3 mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹690</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+     
+  
+      
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y3.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">4 Mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹1021</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y4.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">5 mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹499</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y5.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">6 Mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹699</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y6.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">7 Mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹799</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y7.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">8 Mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹2990</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y8.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">9 Mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹3590</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y9.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">10 Mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹3999</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y10.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">11 Mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹4299</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y11.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">12 Mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹5480</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y12.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">13 Mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹6994</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y13.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">14 Mukhi Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹39990</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y14.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">Ganesh Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹1990</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+
+      <div class="min-w-[250px] border rounded-xl p-3 text-center shadow-md">
+        <img src="y15.jpg" class="rounded-lg mx-auto w-64 h-64 object-cover transition-transform duration-500 hover:scale-110">
+        <p class="mt-2 font-bold">Gauri sankar Rudraksha</p>
+        <p class="text-red-600 font-semibold">₹5999</p>
+        <button class="mt-2 bg-yellow-500 px-4 py-1 rounded-lg transition duration-300 transform hover:scale-105 hover:shadow-mdc hover:bg-yellow-700 text-white">Add to Cart</button>
+      </div>
+
+     
+      
+    </div>
+    
+    
+    <button id="nextBtn" class="absolute right-0 top-1/2 -translate-y-1/2 bg-yellow-500 text-white px-3 py-2 rounded-full shadow hover:bg-yellow-600 z-10">
+      ▶
+    </button>
+  </section>
+  
+ 
+  
+  <script>
+      
+  const mainImage = document.getElementById("mainImage");
+  const thumbContainer = document.querySelector(".flex.space-x-3"); 
+  const thumbnails = thumbContainer.querySelectorAll("img");
+  let imgIndex = 0;
+  let autoChange;
+
+  function startImageChange() {
+    autoChange = setInterval(() => {
+      imgIndex = (imgIndex + 1) % thumbnails.length;
+      mainImage.src = thumbnails[imgIndex].src;
+    }, 5000); 
+  }
+
+  function stopImageChange() {
+    clearInterval(autoChange);
+  }
+
+  if (mainImage && thumbnails.length > 0) {
+    startImageChange();
+
+    thumbnails.forEach((thumb, index) => {
+      thumb.addEventListener("click", () => {
+        mainImage.src = thumb.src;
+        imgIndex = index;
+        stopImageChange();
+        startImageChange();
+      });
+    });
+  }
+
+  document.querySelectorAll(".option-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    btn.classList.toggle("bg-yellow-500");  
+    btn.classList.toggle("text-white");     
+    btn.classList.toggle("border-yellow-700"); 
+  });
+});
+
+  
+
+  function setupExclusiveGroup(groupId) {
+    const buttons = document.querySelectorAll(`#${groupId} .group-btn`);
+
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (btn.classList.contains("bg-yellow-500")) {
+          
+          btn.classList.remove("bg-yellow-500", "text-white", "border-yellow-700");
+        } else {
+          
+          buttons.forEach(b => b.classList.remove("bg-yellow-500", "text-white", "border-yellow-700"));
+          
+          btn.classList.add("bg-yellow-500", "text-white", "border-yellow-700");
+        }
+      });
+    });
+  }
+
+  
+  setupExclusiveGroup("size-group");
+  setupExclusiveGroup("certificate-group");
+
+
+  
+  const decBtn = document.getElementById("decQty");
+  const incBtn = document.getElementById("incQty");
+  const qtySpan = document.getElementById("qty");
+
+  decBtn.addEventListener("click", () => {
+    let current = parseInt(qtySpan.innerText);
+    if (current > 1) {
+      qtySpan.innerText = current - 1;
+    }
+  });
+
+  incBtn.addEventListener("click", () => {
+    let current = parseInt(qtySpan.innerText);
+    qtySpan.innerText = current + 1;
+  });
+  
+    
+  function showToast(message) {
+    const toast = document.createElement("div");
+    toast.textContent = message;
+    toast.className =
+      "fixed bottom-5 right-5 bg-yellow-500 text-white px-4 py-2 rounded-lg shadow-lg animate-fadeIn";
+    document.body.appendChild(toast);
+
+    setTimeout(() => {
+      toast.remove();
+    }, 2500);
+  }
+
+  
+
+  
+  const favBtn = document.getElementById("favBtn");
+  favBtn.addEventListener("click", () => {
+    favBtn.classList.toggle("bg-red-500");
+    favBtn.classList.toggle("text-white");
+    showToast("Added to Favourite ❤️");
+  });
+
+
+
+   
+   const shareBtn = document.getElementById("shareBtn");
+  const sharePopup = document.getElementById("sharePopup");
+  const closePopup = document.getElementById("closePopup");
+
+  shareBtn.addEventListener("click", () => {
+    sharePopup.classList.remove("hidden");
+  });
+
+  closePopup.addEventListener("click", () => {
+    sharePopup.classList.add("hidden");
+  });
+
+  function copyLink() {
+    const linkInput = document.getElementById("pageLink");
+    linkInput.select();
+    document.execCommand("copy");
+    showToast("Link Copied! 📋");
+  }
+  
+   
+    const tabBtns = document.querySelectorAll(".tab-btn");
+    const tabContents = document.querySelectorAll(".tab-content");
+  
+    tabBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        tabBtns.forEach(b => b.classList.remove("text-yellow-600", "border-b-2", "border-yellow-600"));
+        btn.classList.add("text-yellow-600", "border-b-2", "border-yellow-600");
+  
+        tabContents.forEach(content => content.classList.add("hidden"));
+        document.getElementById(btn.dataset.tab).classList.remove("hidden");
+      });
+    });
+  
+    
+    const carousel = document.getElementById("carousel");
+    const nextBtn = document.getElementById("nextBtn");
+    const prevBtn = document.getElementById("prevBtn");
+  
+    let scrollAmount = 300; 
+    let autoScroll;
+  
+    
+    nextBtn.addEventListener("click", () => {
+      carousel.scrollBy({ left: scrollAmount, behavior: "smooth" });
+    });
+    prevBtn.addEventListener("click", () => {
+      carousel.scrollBy({ left: -scrollAmount, behavior: "smooth" });
+    });
+  
+   
+    function startAutoScroll() {
+      autoScroll = setInterval(() => {
+        if (carousel.scrollLeft + carousel.clientWidth >= carousel.scrollWidth) {
+          carousel.scrollTo({ left: 0, behavior: "smooth" }); 
+        } else {
+          carousel.scrollBy({ left: scrollAmount, behavior: "smooth" });
+        }
+      }, 3000);
+    }
+  
+    function stopAutoScroll() {
+      clearInterval(autoScroll);
+    }
+  
+    carousel.addEventListener("mouseenter", stopAutoScroll);
+    carousel.addEventListener("mouseleave", startAutoScroll);
+  
+    startAutoScroll();
+  </script>
+  
+   
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .animate-fadeIn {
+      animation: fadeIn 0.3s ease-in-out;
+    }
+
+  
+   
+
+  </style>
+
+</body>
+</html>
